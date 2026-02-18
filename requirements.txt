@@ -1,13 +1,7 @@
- # list dependencies (matplotlib, requests if api)
-#Requirements.txt
-# List of packages for out BTC bot_trading project
+# Crypto Bros
 # Install with: pip install -r requirements.txt
 
-pandas == 2.2.0         #Reading CSV and handling data
-matplotlib == 3.8.2     #For making charts and plots
+pandas         # Reading CSV and handling data
+matplotlib     # For making charts and plots
+numpy          # Numerical calculations (signals, arrays)
 
-# How to make this file good:
-# 1. Install packages first: pip install pandas matplotlib requests
-# 2. Then run: pip freeze > requirements.txt
-#    This adds exat versions automatically
-# 3. Keep it simple, only what we use.
