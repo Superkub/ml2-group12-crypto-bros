@@ -108,18 +108,20 @@ The entry point. Shows a disclaimer, then gives you a menu:
 
 4. How to Run the Program
 
-Prerequisites
-Python
-pandas, matplotlib, numpy
+Requirements:
 
-Installation
+Python
+pandas
+matplotlib
+numpy
+
+Installation:
 pip install -r requirements.txt
 
 
-Data Setup
+Data Setup:
 Put the Bitcoin CSV file here:
 data/btcusd_1-min_data.csv
-
 
 It needs a Timestamp column (Unix timestamps in seconds) and a Close column.
 
@@ -127,7 +129,7 @@ Running
 python main.py
 
 
-Type "yes" to accept the disclaimer, then use the menu. Option 1 first, then option 2 (minimum 50 days because of SMA 50), then 3-5 are available.
+Type "yes" to accept the disclaimer, CSV will then auto load and resampled in the Dataloader. Press 1 to Calculate SMA and generate signals (minimum 50 days because of SMA 50). Options 2-3 will then be available to use in the main menu.
 
 Running Files Individually
 
