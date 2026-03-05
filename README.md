@@ -2,7 +2,7 @@
 
 A menu-driven Bitcoin trading simulator that uses Simple Moving Average (SMA) crossover strategies on historical price data. Built as a school project for educational purposes.
 
-**Disclaimer:** This is NOT financial or investment advice. All trading is simulated.
+**Disclaimer:** This is NOT a financial or investment advice. All trading is simulated.
 
 ## Features
 
